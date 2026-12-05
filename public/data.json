@@ -1,32 +1,94 @@
 [
   {
-    "id": 50741720,
-    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-    "url": "https://github.com/adriantips/boltossource",
-    "hnUrl": "https://news.ycombinator.com/item?id=50741720",
-    "points": 42,
-    "commentsCount": 21,
-    "author": "adrianbyte",
-    "postedDate": "2026-12-03",
-    "cluster": "systems-hardware",
+    "id": 50762625,
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
+    "hnUrl": "https://news.ycombinator.com/item?id=50762625",
+    "points": 226,
+    "commentsCount": 105,
+    "author": "deyvium",
+    "postedDate": "2026-12-04",
+    "cluster": "devtools-compilers",
     "position": [
-      2.95,
-      -26.14,
-      -23.88
+      8.85,
+      11.82,
+      -17.23
     ],
     "tags": [
-      "#操作システム",
-      "#自作OS",
-      "#プログラミング"
+      "#Rust",
+      "#Pandoc",
+      "#PDF"
     ],
     "summary": {
-      "oneLiner": "自作のx64-86オペレーティングシステムBoltOSについて。",
+      "oneLiner": "Weavonは安全なRustで書かれたPandocの軽量かつ高速な代替品です。",
       "highlights": [
-        "170K行のコードを手書きで書いた完全自作のOS。",
-        "ARMバージョンもあり、AI支援で開発された部分がある。"
+        "従来のPandocよりも15-50倍速く、99.93%の互換性を持つ。",
+        "9.3 MBのサイズで、TeX LiveなしでPDFを生成可能。"
       ],
-      "targetAudience": "自作OSや低レイヤープログラミングに興味がある開発者。",
-      "hackIdea": "UIの改善や新しい機能の提案を受けて、さらなる機能追加を行う。"
+      "targetAudience": "文書作成や変換を効率化したい開発者やライターに最適。",
+      "hackIdea": "さらなる出力フォーマットの追加や、GUIツールの開発を検討したい。"
+    },
+    "isSupernova": true
+  },
+  {
+    "id": 50766754,
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50766754",
+    "points": 26,
+    "commentsCount": 10,
+    "author": "MykhailoSailor",
+    "postedDate": "2026-12-04",
+    "cluster": "ai-agents",
+    "position": [
+      -28.94,
+      10.85,
+      -1.12
+    ],
+    "tags": [
+      "#AI",
+      "#WebGPU",
+      "#ブラウザツール"
+    ],
+    "summary": {
+      "oneLiner": "ブラウザ上で動作するAIツールを提供するアプリ。",
+      "highlights": [
+        "インターネットが遅い環境でも使えるツールを提供。",
+        "高価なサーバーを必要とせず、すべてブラウザ内で処理できる。"
+      ],
+      "targetAudience": "インターネット接続が不安定な環境で作業する人々。",
+      "hackIdea": "ユーザーがカスタムツールを作成できる機能を追加する。"
+    },
+    "isSupernova": true
+  },
+  {
+    "id": 50765469,
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50765469",
+    "points": 21,
+    "commentsCount": 8,
+    "author": "qtk8",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
+    "position": [
+      -19.78,
+      -18.29,
+      21.32
+    ],
+    "tags": [
+      "#シミュレーション",
+      "#プラスチック",
+      "#視覚化"
+    ],
+    "summary": {
+      "oneLiner": "プラスチックディスクの力の分布を視覚化するウェブアプリ。",
+      "highlights": [
+        "ユーザーはディスクを追加したり圧力を増加させることで、力の再配分を視覚的に確認できる。",
+        "ポラライザーを使ったストレスの可視化に基づく新しいアプローチ。"
+      ],
+      "targetAudience": "物理学や材料科学に興味のある人々。",
+      "hackIdea": "リアルタイムでのモデリングや視覚化をさらに進化させ、ユーザーが異なる材料や形状を試せる機能を追加する。"
     },
     "isSupernova": true
   },
@@ -35,93 +97,153 @@
     "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
     "url": "https://playground.archlang.uk/",
     "hnUrl": "https://news.ycombinator.com/item?id=50706368",
-    "points": 241,
-    "commentsCount": 62,
+    "points": 267,
+    "commentsCount": 68,
     "author": "chanmeng",
     "postedDate": "2026-11-30",
     "cluster": "devtools-compilers",
     "position": [
-      25.63,
-      23.52,
-      -12.64
+      22.36,
+      16.29,
+      -32.68
     ],
     "tags": [
       "#ArchLang",
       "#FloorPlans",
-      "#SVG",
-      "#DXF",
-      "#PDF"
+      "#SVG"
     ],
     "summary": {
-      "oneLiner": "コードとしての間取りを作成し、SVG/DXF/PDFにコンパイルするアプリ。",
+      "oneLiner": "コードとしての間取り図をSVG/DXF/PDFにコンパイルするアプリ。",
       "highlights": [
-        "間取りをプログラムとして表現できる新しいアプローチ。",
-        "SVG/DXF/PDF形式で出力でき、広範な利用が可能。"
+        "間取り図をプログラムコードとして表現できる。",
+        "SVG、DXF、PDFフォーマットにエクスポート可能。"
       ],
-      "targetAudience": "デザイナーや建築家、CADユーザーに最適なツール。",
-      "hackIdea": "ユーザーがカスタムテンプレートを作成できる機能を追加する。"
+      "targetAudience": "建築デザインやプログラミングに興味がある人。",
+      "hackIdea": "ユーザーが独自のテンプレートを作成できる機能を追加したい。"
     },
-    "isSupernova": true
+    "isSupernova": false
   },
   {
-    "id": 50746009,
-    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-    "url": "https://github.com/giovantenne/nixorium",
-    "hnUrl": "https://news.ycombinator.com/item?id=50746009",
-    "points": 139,
-    "commentsCount": 52,
-    "author": "zener79",
-    "postedDate": "2026-12-03",
-    "cluster": "systems-hardware",
+    "id": 50763534,
+    "title": "Show HN: My little VHS digitization project that turned into a family archive",
+    "url": "https://tapesplit.org",
+    "hnUrl": "https://news.ycombinator.com/item?id=50763534",
+    "points": 20,
+    "commentsCount": 9,
+    "author": "installer",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
     "position": [
-      4.62,
-      -33.63,
-      -19.95
+      -12.27,
+      -25.75,
+      11.96
     ],
     "tags": [
-      "#NixOS",
-      "#fleetManagement",
-      "#schoolLabs"
+      "#VHS",
+      "#デジタル化",
+      "#家族アーカイブ"
     ],
     "summary": {
-      "oneLiner": "NixOSの管理を簡素化するためのツール。",
+      "oneLiner": "家族のホームビデオをデジタル化してアーカイブするプロジェクト。",
       "highlights": [
-        "学校のラボで日常的に使用されている実用的な管理ツール。",
-        "NixOSの特性を活かした効率的なデプロイと管理機能。"
+        "31時間のホームビデオを自動で視聴できる仕組み。",
+        "家族の思い出を簡単に管理できるアーカイブ機能。"
       ],
-      "targetAudience": "NixOSを利用している教育機関や研究機関のIT管理者。",
-      "hackIdea": "GUIの改善や、他のOSとの互換性を持たせた機能追加。"
+      "targetAudience": "家族の思い出を保存したい人や映像をデジタル化したい人。",
+      "hackIdea": "ユーザーがカスタマイズできるタグ付けシステムを追加して、ビデオをより簡単に検索できるようにする。"
     },
-    "isSupernova": true
+    "isSupernova": false
+  },
+  {
+    "id": 50764740,
+    "title": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+    "url": "https://pushqueue.dev/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50764740",
+    "points": 9,
+    "commentsCount": 0,
+    "author": "spidi123q",
+    "postedDate": "2026-12-04",
+    "cluster": "privacy-decentralized",
+    "position": [
+      31.45,
+      -16.44,
+      22.82
+    ],
+    "tags": [
+      "#自ホスティング",
+      "#MITライセンス",
+      "#タスクキュー"
+    ],
+    "summary": {
+      "oneLiner": "BullMQやGCP Taskの代替となる自ホスティング可能なタスクキューアプリ。",
+      "highlights": [
+        "MITライセンスで自由に利用・改変できる。",
+        "自分のサーバーでホスト可能なため、プライバシーを重視するユーザーに最適。"
+      ],
+      "targetAudience": "プライバシーを重視し、自ホスティングを好む開発者。",
+      "hackIdea": "ユーザーインターフェースの改善や、タスクの監視機能を追加して、使いやすさを向上させる。"
+    },
+    "isSupernova": false
   },
   {
     "id": 50742379,
     "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
     "hnUrl": "https://news.ycombinator.com/item?id=50742379",
-    "points": 271,
-    "commentsCount": 89,
+    "points": 280,
+    "commentsCount": 92,
     "author": "nonadhocproblem",
     "postedDate": "2026-12-03",
     "cluster": "devtools-compilers",
     "position": [
-      8.83,
-      14.47,
-      11.73
+      10.5,
+      -1.55,
+      -17.47
     ],
     "tags": [
-      "#decompression",
-      "#zstd",
-      "#performance"
+      "#圧縮",
+      "#データ処理",
+      "#パフォーマンス"
     ],
     "summary": {
-      "oneLiner": "zstdより最大3倍速く、より良い比率でデータを解凍するアプリ。",
+      "oneLiner": "zstdより最大3倍速いデータ圧縮を実現したアプリ。",
       "highlights": [
-        "zstdよりも高速な解凍速度を実現。",
-        "圧縮率が向上し、効率的なストレージ利用が可能。"
+        "従来のzstdよりも高い圧縮率を提供",
+        "データデコンプレッションの速度が大幅に向上"
       ],
-      "targetAudience": "データ圧縮やパフォーマンス向上に関心のある開発者。",
-      "hackIdea": "さらなる圧縮アルゴリズムの比較テストを行い、ユーザーインターフェースを改善する。"
+      "targetAudience": "データ処理や圧縮を行う開発者やエンジニアに最適。",
+      "hackIdea": "さらなる圧縮アルゴリズムの最適化や、GUIを追加して使いやすくする。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50746009,
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "url": "https://github.com/giovantenne/nixorium",
+    "hnUrl": "https://news.ycombinator.com/item?id=50746009",
+    "points": 146,
+    "commentsCount": 52,
+    "author": "zener79",
+    "postedDate": "2026-12-03",
+    "cluster": "systems-hardware",
+    "position": [
+      9.76,
+      -29.02,
+      -11.59
+    ],
+    "tags": [
+      "#NixOS",
+      "#管理ツール",
+      "#学校"
+    ],
+    "summary": {
+      "oneLiner": "NixOSを使った学校のラボ向けのフリート管理ツール。",
+      "highlights": [
+        "学校のラボで日常的に使用されている実績がある。",
+        "NixOSの特性を活かした効率的な管理が可能。"
+      ],
+      "targetAudience": "学校や教育機関でITインフラを管理する人々。",
+      "hackIdea": "ユーザーインターフェースをより直感的にし、初心者向けのチュートリアルを充実させる。"
     },
     "isSupernova": false
   },
@@ -130,15 +252,15 @@
     "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
     "url": "https://github.com/someben/dungeon-bang",
     "hnUrl": "https://news.ycombinator.com/item?id=50706875",
-    "points": 120,
+    "points": 126,
     "commentsCount": 47,
     "author": "someben",
     "postedDate": "2026-11-30",
     "cluster": "productivity-pkm",
     "position": [
-      4.69,
-      36.49,
-      17.15
+      0.33,
+      36.16,
+      20.25
     ],
     "tags": [
       "#ボードゲーム",
@@ -148,73 +270,105 @@
     "summary": {
       "oneLiner": "1975年のダンジョンボードゲームのクラスバランスを修正するシミュレーションアプリ。",
       "highlights": [
-        "オリジナルのゲームメカニクスを再現しつつ、バランス調整を行う新しいアプローチ",
-        "GitHubでオープンソースとして提供され、コミュニティからのフィードバックを受け入れる"
+        "ゲームのクラスバランスを分析し、プレイヤーの体験を向上させる。",
+        "オープンソースであり、誰でもコードを確認・改善できる。"
       ],
-      "targetAudience": "ボードゲーム愛好者やゲームデザインに興味のある人々に刺さる。",
-      "hackIdea": "ユーザーが独自のキャラクターやルールを追加できるモジュールを実装して、カスタマイズ性を高める。"
+      "targetAudience": "ボードゲーム愛好者やゲームデザイナーに最適。",
+      "hackIdea": "プレイヤー間のフィードバックを取り入れたバランス調整機能を追加する。"
     },
     "isSupernova": false
   },
   {
-    "id": 50749041,
-    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-    "url": "https://arktype.io/docs/blog/3.0",
-    "hnUrl": "https://news.ycombinator.com/item?id=50749041",
-    "points": 43,
-    "commentsCount": 13,
-    "author": "ssalbdivad",
-    "postedDate": "2026-12-03",
+    "id": 50766762,
+    "title": "Show HN: Client-side PDF/CSV parser for HVAC supply-house warranty credits",
+    "url": "https://hopscotchbuilt.com/scanner/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50766762",
+    "points": 2,
+    "commentsCount": 0,
+    "author": "chrisfree123",
+    "postedDate": "2026-12-04",
     "cluster": "devtools-compilers",
     "position": [
-      11.33,
-      26.01,
-      -10.57
+      24.08,
+      8.91,
+      -31.6
     ],
     "tags": [
-      "#TypeScript",
-      "#Precompilation",
-      "#Validation"
+      "#PDF",
+      "#CSV",
+      "#HVAC",
+      "#parser"
     ],
     "summary": {
-      "oneLiner": "ArkType 3.0は、事前コンパイルによる高速なTypeScriptバリデータを提供するライブラリです。",
+      "oneLiner": "クライアントサイドでPDFやCSVを解析するアプリ。",
       "highlights": [
-        "新機能`@ark/aot`により、15倍速いバリデーションを実現。",
-        "出力するJSは21倍小さく、63倍早く起動します。"
+        "HVAC業界向けの特化した解析機能を提供",
+        "ユーザーが簡単に warranty credits を管理できる"
       ],
-      "targetAudience": "TypeScriptを使用する開発者やパフォーマンスを重視するエンジニアに最適。",
-      "hackIdea": "さらなる軽量化や、他のライブラリとの互換性向上を目指したプラグイン機能の追加。"
+      "targetAudience": "HVAC業界のプロフェッショナルや技術者に最適。",
+      "hackIdea": "OCR機能を追加して、スキャンした文書から直接データを抽出できるようにしたい。"
     },
     "isSupernova": false
   },
   {
-    "id": 50747906,
-    "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-    "url": "https://github.com/parterburn/even-more-gestures",
-    "hnUrl": "https://news.ycombinator.com/item?id=50747906",
-    "points": 21,
-    "commentsCount": 4,
-    "author": "parterburn",
-    "postedDate": "2026-12-03",
-    "cluster": "productivity-pkm",
+    "id": 50769016,
+    "title": "Show HN: I built the world's strongest classical chess engine",
+    "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
+    "hnUrl": "https://news.ycombinator.com/item?id=50769016",
+    "points": 2,
+    "commentsCount": 0,
+    "author": "jackyuanybt",
+    "postedDate": "2026-12-05",
+    "cluster": "ai-agents",
     "position": [
-      15.05,
-      25.98,
-      30.98
+      -33.41,
+      18.39,
+      9.71
     ],
     "tags": [
-      "#Mac",
-      "#TrackpadGestures",
-      "#Productivity"
+      "#チェス",
+      "#AI",
+      "#Stockfish"
     ],
     "summary": {
-      "oneLiner": "Macのトラックパッドジェスチャーを60のアプリ向けにカスタマイズできるツール。",
+      "oneLiner": "世界最強の古典チェスエンジンを開発した。",
       "highlights": [
-        "BetterTouchToolの設定を拡張し、使いやすくした。",
-        "アプリごとに異なるジェスチャーを手軽に共有できる機能がある。"
+        "AIエージェントを使用してStockfish 19のニューラルネットを分析。",
+        "新しい構造を古い手書き評価に追加し、Stockfish 16に約6,900のテーブル値を統合。"
       ],
-      "targetAudience": "Macユーザーで、作業効率を向上させたい人。",
-      "hackIdea": "ユーザーが自分のジェスチャー設定をコミュニティと共有できるプラットフォームを追加したい。"
+      "targetAudience": "チェス愛好者やAI技術に興味がある開発者。",
+      "hackIdea": "さらなるエンジンの最適化のために他のAIアルゴリズムを統合することを検討する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50763478,
+    "title": "Show HN: Are we post-quantum? Check your site's TLS",
+    "url": "https://arewepostquantum.com/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50763478",
+    "points": 8,
+    "commentsCount": 1,
+    "author": "matanyall",
+    "postedDate": "2026-12-04",
+    "cluster": "privacy-decentralized",
+    "position": [
+      17.03,
+      -20.31,
+      23.38
+    ],
+    "tags": [
+      "#TLS",
+      "#量子コンピュータ",
+      "#セキュリティ"
+    ],
+    "summary": {
+      "oneLiner": "サイトのTLSがポスト量子に対応しているかをチェックするサービス。",
+      "highlights": [
+        "量子コンピュータ時代に向けてのサイトのセキュリティ評価が可能",
+        "簡単に自サイトのTLSの状態を確認できるユーザーフレンドリーなインターフェース"
+      ],
+      "targetAudience": "ウェブサイトの運営者やセキュリティに関心のある技術者。",
+      "hackIdea": "TLSの状態チェックに加えて、ポスト量子暗号の導入ガイドや、改善提案を提供する機能を追加する。"
     },
     "isSupernova": false
   },
@@ -223,29 +377,60 @@
     "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
     "url": "https://guitarist.tools",
     "hnUrl": "https://news.ycombinator.com/item?id=50735795",
-    "points": 179,
-    "commentsCount": 55,
+    "points": 184,
+    "commentsCount": 58,
     "author": "mgechev",
     "postedDate": "2026-12-02",
-    "cluster": "web-creative",
+    "cluster": "productivity-pkm",
     "position": [
-      -8.06,
-      -21.5,
-      10.35
+      11.88,
+      26.42,
+      21.35
     ],
     "tags": [
       "#ギター",
-      "#練習ツール",
+      "#練習",
       "#オープンソース"
     ],
     "summary": {
-      "oneLiner": "オープンソースのギタープラクティススタジオ。",
+      "oneLiner": "オープンソースのギタープラクティススタジオで、ステム抽出とNAMリグを提供。",
       "highlights": [
-        "ステム抽出機能で楽器のパートを分離可能",
-        "NAM機器との連携で多彩な練習が実現"
+        "ステム抽出機能により、特定の楽器やボーカルを分離して練習できる。",
+        "NAMリグを使うことで、リアルな音響環境を再現し、より効果的な練習が可能。"
       ],
-      "targetAudience": "ギターを練習したいミュージシャンや音楽愛好家。",
-      "hackIdea": "音楽理論のインタラクティブなチュートリアルを追加して、初心者の学習をサポートする。"
+      "targetAudience": "ギターを練習したいすべてのミュージシャンや音楽愛好者。",
+      "hackIdea": "AIを活用して、個々の演奏スタイルに合わせたカスタム練習プランを提供する機能を追加する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50749041,
+    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "url": "https://arktype.io/docs/blog/3.0",
+    "hnUrl": "https://news.ycombinator.com/item?id=50749041",
+    "points": 51,
+    "commentsCount": 14,
+    "author": "ssalbdivad",
+    "postedDate": "2026-12-03",
+    "cluster": "devtools-compilers",
+    "position": [
+      8.38,
+      13.76,
+      -14.35
+    ],
+    "tags": [
+      "#TypeScript",
+      "#プリコンパイル",
+      "#バリデーション"
+    ],
+    "summary": {
+      "oneLiner": "ArkType 3.0は、セット理論に基づいたプリコンパイルTSバリデータです。",
+      "highlights": [
+        "新機能`@ark/aot`により、JSのバリデーションが15倍速く、21倍小さく、63倍早く開始できる。",
+        "動的ライブラリのインポートとビルドステップの最適化のトレードオフを劇的に改善。"
+      ],
+      "targetAudience": "TypeScriptを使用している開発者やバリデーションに関心のある人々。",
+      "hackIdea": "さらなるパフォーマンス向上のために、異なる使用ケースに特化したプリコンパイルオプションを追加したい。"
     },
     "isSupernova": false
   },
@@ -254,15 +439,15 @@
     "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
     "url": "https://pryzmera.com/",
     "hnUrl": "https://news.ycombinator.com/item?id=50730306",
-    "points": 164,
+    "points": 172,
     "commentsCount": 69,
     "author": "RedMindZ",
     "postedDate": "2026-12-02",
     "cluster": "web-creative",
     "position": [
-      -28.59,
-      -4.81,
-      26.85
+      -38.85,
+      -17.89,
+      17.72
     ],
     "tags": [
       "#PDFViewer",
@@ -270,13 +455,108 @@
       "#VectorGraphics"
     ],
     "summary": {
-      "oneLiner": "GPUを活用した高速PDFビューア。",
+      "oneLiner": "GPUをフル活用した高速PDFビューア。",
       "highlights": [
-        "CADソフトウェアによって生成された数百万のベクターパスを効率的にレンダリングできる。",
-        "5年以上の開発と3つの異なる言語での反復を経て完成したアプリ。"
+        "CADソフトウェアから生成された数百万のベクトルパスを効率的に描画。",
+        "5年以上の開発と3つの異なる言語でのイテレーションを経て完成。"
       ],
-      "targetAudience": "CADを利用しているプロフェッショナルや大量のPDFを扱うユーザー。",
-      "hackIdea": "さらに多様なファイル形式に対応し、ユーザーインターフェースを改善することで使いやすさを向上させる。"
+      "targetAudience": "CAD関連の仕事をする人や大量のPDFを扱うユーザー。",
+      "hackIdea": "さらに多機能な注釈ツールを追加して、PDF管理を強化する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50764736,
+    "title": "Show HN: Seeing if possible to play with spacetime via browser",
+    "url": "https://github.com/dvelton/spacetime-split",
+    "hnUrl": "https://news.ycombinator.com/item?id=50764736",
+    "points": 2,
+    "commentsCount": 0,
+    "author": "deevelton",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
+    "position": [
+      -17.51,
+      -12.65,
+      25.11
+    ],
+    "tags": [
+      "#spacetime",
+      "#browser",
+      "#3D"
+    ],
+    "summary": {
+      "oneLiner": "ブラウザを通じて時空を操作する可能性を探るアプリ。",
+      "highlights": [
+        "時空をテーマにした独自のインタラクティブ体験。",
+        "ブラウザベースで手軽に実験できる点が魅力。"
+      ],
+      "targetAudience": "インタラクティブなコンテンツに興味がある開発者やデザイナー。",
+      "hackIdea": "ユーザーがカスタマイズ可能な時空シミュレーション機能を追加する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50764616,
+    "title": "Show HN: Komu Forum – WebRTC rooms with 48kHz audio, whiteboards, and OBS feeds",
+    "url": "https://komu-forum.vercel.app/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50764616",
+    "points": 5,
+    "commentsCount": 0,
+    "author": "Komumech",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
+    "position": [
+      -7.91,
+      -22.43,
+      23.52
+    ],
+    "tags": [
+      "#WebRTC",
+      "#音声通信",
+      "#ホワイトボード",
+      "#OBS"
+    ],
+    "summary": {
+      "oneLiner": "WebRTCを利用した音声ルームとホワイトボード機能を持つフォーラムアプリ。",
+      "highlights": [
+        "48kHzの高音質音声通信を実現",
+        "リアルタイムでのホワイトボード共有機能"
+      ],
+      "targetAudience": "オンライン会議やコラボレーションを行う人々。",
+      "hackIdea": "ユーザー間のフィードバック機能を追加して、インタラクションを強化する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50747906,
+    "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+    "url": "https://github.com/parterburn/even-more-gestures",
+    "hnUrl": "https://news.ycombinator.com/item?id=50747906",
+    "points": 25,
+    "commentsCount": 6,
+    "author": "parterburn",
+    "postedDate": "2026-12-03",
+    "cluster": "productivity-pkm",
+    "position": [
+      8.33,
+      26.79,
+      12.77
+    ],
+    "tags": [
+      "#Mac",
+      "#TrackpadGestures",
+      "#Productivity",
+      "#OpenSource"
+    ],
+    "summary": {
+      "oneLiner": "Macのトラックパッドジェスチャーを60アプリ用にカスタマイズできるツール。",
+      "highlights": [
+        "多くのアプリで使えるカスタムジェスチャーのプリセットを提供",
+        "BetterTouchToolを超える簡単なセッティングと共有機能"
+      ],
+      "targetAudience": "生産性向上を目指すMacユーザーやデベロッパー。",
+      "hackIdea": "ユーザーが自分のジェスチャーを簡単に作成・共有できる機能を追加したい。"
     },
     "isSupernova": false
   },
@@ -285,29 +565,29 @@
     "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
     "hnUrl": "https://news.ycombinator.com/item?id=50730725",
-    "points": 103,
+    "points": 109,
     "commentsCount": 19,
     "author": "praveenperera",
     "postedDate": "2026-12-02",
     "cluster": "devtools-compilers",
     "position": [
-      9.21,
-      32.73,
-      -9.4
+      -0.53,
+      22.83,
+      -6.58
     ],
     "tags": [
       "#TLA+",
       "#GPU",
-      "#モデル検査"
+      "#ModelChecking"
     ],
     "summary": {
-      "oneLiner": "GPU上でTLA+モデル検査を行い、TLCより4600倍高速化するアプリ。",
+      "oneLiner": "GPUを利用したTLA+モデルチェックが4600倍高速に。",
       "highlights": [
-        "従来のTLCと比べて大幅な速度向上を実現。",
-        "GPUを活用した新しいモデル検査のアプローチ。"
+        "従来のTLCに比べて計算速度が4600倍向上。",
+        "GPUを活用することで大規模なモデルの検証が容易に。"
       ],
-      "targetAudience": "形式検証やモデル検査に興味がある開発者。",
-      "hackIdea": "さらなるパフォーマンス改善や、他の形式手法との統合を検討する。"
+      "targetAudience": "形式手法や並列計算に興味がある開発者や研究者。",
+      "hackIdea": "さらなる性能向上のために、マルチGPUサポートを追加する。"
     },
     "isSupernova": false
   },
@@ -316,60 +596,29 @@
     "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
     "url": "https://github.com/dellarb/registreasy",
     "hnUrl": "https://news.ycombinator.com/item?id=50740889",
-    "points": 49,
+    "points": 51,
     "commentsCount": 33,
     "author": "dellarb",
     "postedDate": "2026-12-03",
     "cluster": "privacy-decentralized",
     "position": [
-      21.2,
-      -34.76,
-      14.89
+      41.47,
+      -33.83,
+      28.05
     ],
     "tags": [
       "#Docker",
-      "#SelfHosted",
-      "#ImageRegistry"
+      "#self-hosted",
+      "#registry"
     ],
     "summary": {
-      "oneLiner": "簡単に使える自己ホスト型のDockerイメージレジストリ。",
+      "oneLiner": "シンプルなアカウントで使える自己ホスト型のDockerイメージレジストリ。",
       "highlights": [
-        "シンプルなパスワード設定でプッシュとプルの管理が可能。",
-        "複雑な設定を必要とせず、柔軟なパスワードオプションを提供。"
+        "パスワードを使った2つのアカウントで簡単に画像をプッシュ・プル可能。",
+        "複雑な設定や権限管理を必要とせずに運用できるシステム。"
       ],
-      "targetAudience": "Dockerイメージを自己ホストしたい開発者や運用者。",
-      "hackIdea": "ユーザーインターフェースを追加して、より直感的な操作を可能にする。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50746660,
-    "title": "Show HN: Fuck it – how I surrendered my privacy to agents",
-    "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50746660",
-    "points": 20,
-    "commentsCount": 7,
-    "author": "frabjoused",
-    "postedDate": "2026-12-03",
-    "cluster": "privacy-decentralized",
-    "position": [
-      19.4,
-      -29.11,
-      11.05
-    ],
-    "tags": [
-      "#プライバシー",
-      "#エージェント",
-      "#自己開示"
-    ],
-    "summary": {
-      "oneLiner": "プライバシーを犠牲にする決断についての考察。",
-      "highlights": [
-        "エージェントにプライバシーを譲渡する理由とその影響。",
-        "自己開示がもたらす心理的な変化と社会的影響。"
-      ],
-      "targetAudience": "プライバシー問題に興味のある人々や技術愛好家。",
-      "hackIdea": "プライバシーを守りながらエージェントを活用する仕組みを提案したい。"
+      "targetAudience": "Dockerイメージを管理したい開発者や運用者。",
+      "hackIdea": "ユーザー管理をさらに簡単にするUIを追加したり、APIを提供して他のツールと連携可能にする。"
     },
     "isSupernova": false
   },
@@ -384,147 +633,149 @@
     "postedDate": "2026-12-01",
     "cluster": "ai-agents",
     "position": [
-      -16.63,
-      14.83,
-      -12.67
+      -22.88,
+      18.47,
+      -25.86
     ],
     "tags": [
       "#AI",
       "#テキスト生成",
-      "#開発ツール"
+      "#ユーザーインターフェース"
     ],
     "summary": {
-      "oneLiner": "コーディングエージェントが生成したテキストを洗練させるためのGUIアプリ。",
+      "oneLiner": "コーディングエージェントが生成するテキストを磨くためのGUIです。",
       "highlights": [
-        "ユーザーが生成したテキストを直感的に編集できるインターフェース。",
-        "AIによるテキスト補完機能を活用して、より質の高い出力を実現。"
+        "ユーザーが簡単にテキストを編集できるインターフェースを提供。",
+        "AIによる自動生成テキストの品質向上に特化している。"
       ],
-      "targetAudience": "AIを活用した開発を行うプログラマーやデベロッパー。",
-      "hackIdea": "ユーザーのフィードバックに基づいて、AIの学習を強化する機能を追加したい。"
+      "targetAudience": "テキスト生成AIを使う開発者やライターに最適。",
+      "hackIdea": "ユーザーのフィードバックを取り入れて、さらなるカスタマイズ機能を追加する。"
     },
     "isSupernova": false
   },
   {
-    "id": 50744619,
-    "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-    "url": "https://github.com/hyscaler/HyScribe",
-    "hnUrl": "https://news.ycombinator.com/item?id=50744619",
-    "points": 92,
-    "commentsCount": 76,
-    "author": "Sid_Lmao",
-    "postedDate": "2026-12-03",
-    "cluster": "devtools-compilers",
-    "position": [
-      29.15,
-      13.23,
-      -12.34
-    ],
-    "tags": [
-      "#Rust",
-      "#WordPress",
-      "#CMS"
-    ],
-    "summary": {
-      "oneLiner": "Rustで書かれたWordPressの代替品。",
-      "highlights": [
-        "Rustのパフォーマンスと安全性を活かしたCMS。",
-        "既存のWordPressサイトに簡単に置き換え可能。"
-      ],
-      "targetAudience": "Rustに興味があり、軽量なCMSを求める開発者。",
-      "hackIdea": "プラグインシステムを実装して、既存のWordPressプラグインと互換性を持たせる。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50734761,
-    "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
-    "url": "https://scene.p10node.org/en",
-    "hnUrl": "https://news.ycombinator.com/item?id=50734761",
-    "points": 41,
+    "id": 50761002,
+    "title": "Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp",
+    "url": "https://github.com/isacssw/serra",
+    "hnUrl": "https://news.ycombinator.com/item?id=50761002",
+    "points": 4,
     "commentsCount": 0,
-    "author": "pierreneter",
-    "postedDate": "2026-12-02",
-    "cluster": "web-creative",
-    "position": [
-      -17.06,
-      -18.02,
-      15.41
-    ],
-    "tags": [
-      "#カメラ技法",
-      "#映像制作",
-      "#ハンドブック"
-    ],
-    "summary": {
-      "oneLiner": "映像制作に役立つカメラアングルや技法をまとめたハンドブック。",
-      "highlights": [
-        "多様なカメラショットとアングルの具体例を提供",
-        "映像制作初心者からプロまで活用できる内容"
-      ],
-      "targetAudience": "映像制作に興味があるクリエイターや学生。",
-      "hackIdea": "ユーザーが自身の作品をアップロードし、フィードバックを得られるコミュニティ機能を追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50748159,
-    "title": "Show HN: 3–5x faster inference for computer vision models, fastforks",
-    "url": "https://github.com/kleinicke/fastforks",
-    "hnUrl": "https://news.ycombinator.com/item?id=50748159",
-    "points": 7,
-    "commentsCount": 4,
-    "author": "kleinicke",
-    "postedDate": "2026-12-03",
+    "author": "isacbuilds",
+    "postedDate": "2026-12-04",
     "cluster": "ai-agents",
     "position": [
-      -47.02,
-      22.99,
-      -9.56
+      -13.79,
+      11.88,
+      -15.4
     ],
     "tags": [
       "#AI",
-      "#ComputerVision",
-      "#Inference"
+      "#Slack",
+      "#Telegram",
+      "#Discord",
+      "#ClickUp"
     ],
     "summary": {
-      "oneLiner": "コンピュータビジョンモデルの推論を3〜5倍速くするアプリ。",
+      "oneLiner": "SlackやTelegram、Discordなどでコーディングエージェントを操作できるアプリ。",
       "highlights": [
-        "コンピュータビジョンモデルの推論速度を大幅に向上させる技術。",
-        "GitHub上でオープンソースとして提供されているため、誰でも利用可能。"
+        "複数のプラットフォームでエージェントを管理できる利便性。",
+        "ユーザーが自分のコーディングエージェントを簡単に操作可能。"
       ],
-      "targetAudience": "AIや機械学習に関心のある開発者や研究者。",
-      "hackIdea": "さらに多くのモデルに対応するためのプラグインシステムを追加したい。"
+      "targetAudience": "プログラミングを行う人やチーム向けのツールを探している人。",
+      "hackIdea": "AIエージェントに自然言語での指示機能を追加し、より直感的な操作を可能にする。"
     },
     "isSupernova": false
   },
   {
-    "id": 50704833,
-    "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
-    "url": "https://github.com/hiAndrewQuinn/fork-point",
-    "hnUrl": "https://news.ycombinator.com/item?id=50704833",
-    "points": 23,
+    "id": 50760503,
+    "title": "Show HN: Bald – The World’s Fastest Linker",
+    "url": "https://heavey.dev/2026/12/04/bald/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50760503",
+    "points": 4,
     "commentsCount": 0,
-    "author": "hiAndrewQuinn",
-    "postedDate": "2026-11-30",
-    "cluster": "productivity-pkm",
+    "author": "mutant_self",
+    "postedDate": "2026-12-04",
+    "cluster": "devtools-compilers",
     "position": [
-      13.22,
-      33.61,
-      8.01
+      10.82,
+      17.73,
+      -11.24
     ],
     "tags": [
-      "#言語学習",
-      "#プログラミング",
-      "#教育"
+      "#リンク",
+      "#コンパイラ",
+      "#開発ツール"
     ],
     "summary": {
-      "oneLiner": "初心者がプログラミング言語を学ぶ手助けをするアプリ。",
+      "oneLiner": "Baldは世界最速のリンクツールです。",
       "highlights": [
-        "過去の間違いを振り返ることで学習効果を高める。",
-        "ユーザーが自分の進捗を追跡しやすくする機能がある。"
+        "リンク速度が従来のツールと比較して圧倒的に速い。",
+        "使いやすいCLIインターフェースを提供し、開発者の生産性を向上させる。"
       ],
-      "targetAudience": "プログラミングを学びたい初心者や言語習得者。",
-      "hackIdea": "ユーザーが自分の進捗を視覚化できるダッシュボードを追加する。"
+      "targetAudience": "高速なビルド時間を求める開発者に最適。",
+      "hackIdea": "さらなる最適化のために、マルチスレッド処理を追加したり、プラグインシステムを導入して機能を拡張する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50760218,
+    "title": "Show HN: Everglow – a private AI journal for iPhone that cites your own entries",
+    "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+    "hnUrl": "https://news.ycombinator.com/item?id=50760218",
+    "points": 4,
+    "commentsCount": 2,
+    "author": "xander_1024",
+    "postedDate": "2026-12-04",
+    "cluster": "productivity-pkm",
+    "position": [
+      18.15,
+      23.78,
+      23.64
+    ],
+    "tags": [
+      "#AI",
+      "#ジャーナル",
+      "#プライバシー"
+    ],
+    "summary": {
+      "oneLiner": "Everglowは、自分の思い出を記録し、AIと対話できるプライベートなジャーナルアプリです。",
+      "highlights": [
+        "AIが過去のエントリーを参照し、ユーザーと対話する機能がある。",
+        "ユーザーの記憶を補助するために設計されたジャーナルアプリ。"
+      ],
+      "targetAudience": "記憶力に不安を感じる人や、日々の出来事を記録したい人に最適。",
+      "hackIdea": "ユーザーの気分や感情に基づいて記録を振り返るフィードバック機能を追加したい。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50746660,
+    "title": "Show HN: Fuck it – how I surrendered my privacy to agents",
+    "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50746660",
+    "points": 33,
+    "commentsCount": 12,
+    "author": "frabjoused",
+    "postedDate": "2026-12-03",
+    "cluster": "privacy-decentralized",
+    "position": [
+      38.65,
+      -26.42,
+      15.08
+    ],
+    "tags": [
+      "#プライバシー",
+      "#暗号化",
+      "#自己主張"
+    ],
+    "summary": {
+      "oneLiner": "プライバシーを手放した経験を語るアプリ。",
+      "highlights": [
+        "プライバシーを放棄することの影響を深く考察。",
+        "エージェントとの関係を通じて得た教訓を共有。"
+      ],
+      "targetAudience": "プライバシーや自己表現に興味がある人。",
+      "hackIdea": "ユーザーのプライバシーを守るための新しい機能やツールの追加。"
     },
     "isSupernova": false
   },
@@ -539,9 +790,9 @@
     "postedDate": "2026-11-30",
     "cluster": "productivity-pkm",
     "position": [
-      13.14,
-      19.47,
-      28.1
+      10.24,
+      24.64,
+      18.86
     ],
     "tags": [
       "#DAW",
@@ -551,167 +802,261 @@
     "summary": {
       "oneLiner": "Mac、Windows、Linux向けの無料オープンソースDAW。",
       "highlights": [
-        "クロスプラットフォームで使用可能で、音楽制作を簡単に行える。",
-        "オープンソースであり、誰でもカスタマイズや改善が可能。"
+        "クロスプラットフォーム対応で多様な環境で使用可能。",
+        "オープンソースによりカスタマイズ性が高い。"
       ],
-      "targetAudience": "音楽制作に興味があるクリエイターや開発者。",
-      "hackIdea": "プラグインのエコシステムを構築し、ユーザーが簡単に拡張できるようにする。"
+      "targetAudience": "音楽制作を行うクリエイターや開発者。",
+      "hackIdea": "プラグインのサポートを強化し、ユーザーが独自のエフェクトを作成できる機能を追加する。"
     },
     "isSupernova": false
   },
   {
-    "id": 50752947,
-    "title": "Show HN: Marble3 – a 3D game engine for the web",
-    "url": "https://marble3.dev/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50752947",
-    "points": 3,
+    "id": 50734761,
+    "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+    "url": "https://scene.p10node.org/en",
+    "hnUrl": "https://news.ycombinator.com/item?id=50734761",
+    "points": 45,
     "commentsCount": 2,
-    "author": "benoit-hirbec",
-    "postedDate": "2026-12-03",
+    "author": "pierreneter",
+    "postedDate": "2026-12-02",
     "cluster": "web-creative",
     "position": [
-      -22.97,
-      -8.02,
-      13.12
+      -20.55,
+      -16.94,
+      4.4
     ],
     "tags": [
-      "#3Dゲーム",
-      "#WebAssembly",
-      "#オープンソース"
+      "#カメラアングル",
+      "#フィルム技術",
+      "#映像制作"
     ],
     "summary": {
-      "oneLiner": "Marble3はブラウザで動作する軽量なオープンソースの3Dゲームエンジンです。",
+      "oneLiner": "カメラアングルやショット、フィルム技術のハンドブックです。",
       "highlights": [
-        "TypeScriptとThree.jsを組み合わせて構築されている",
-        "Bullet physicsをWebAssemblyで動かすことができる"
+        "多様なカメラアングルとショットを網羅している",
+        "映像制作に役立つ技術が解説されている"
       ],
-      "targetAudience": "ウェブベースのゲーム開発者や3Dエンターテインメントに関心のある人々",
-      "hackIdea": "より多くの物理エンジンのサポートや、マルチプレイヤー機能の追加を検討"
+      "targetAudience": "映像制作に興味があるクリエイターや学生",
+      "hackIdea": "ユーザーが自分の作品をアップロードし、アングルや技術を共有できるプラットフォームを追加したい"
     },
     "isSupernova": false
   },
   {
-    "id": 50752786,
-    "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
-    "url": "https://github.com/michaeldmueller/hue-claude",
-    "hnUrl": "https://news.ycombinator.com/item?id=50752786",
-    "points": 3,
-    "commentsCount": 0,
-    "author": "lurkingllama",
-    "postedDate": "2026-12-03",
-    "cluster": "productivity-pkm",
-    "position": [
-      14.98,
-      26.94,
-      19.14
-    ],
-    "tags": [
-      "#PhilipsHue",
-      "#ClaudeCode",
-      "#通知"
-    ],
-    "summary": {
-      "oneLiner": "Claude Codeの入力待ちをPhilips Hueライトで通知するアプリ。",
-      "highlights": [
-        "タスクの入力待ちを視覚的に知らせる機能",
-        "ターミナルチェックのリマインダーとしても機能"
-      ],
-      "targetAudience": "タスク管理や生産性向上を目指す開発者やユーザー",
-      "hackIdea": "他のスマートデバイスとも連携して通知機能を拡張する"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50751206,
-    "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
-    "url": "https://github.com/contrastdata/lakeserve",
-    "hnUrl": "https://news.ycombinator.com/item?id=50751206",
+    "id": 50759349,
+    "title": "Show HN: Taskusanakirja – fastest Finnish to English dictionary",
+    "url": "https://taskusanakirja.com/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50759349",
     "points": 4,
     "commentsCount": 0,
-    "author": "vsunderland",
+    "author": "hiAndrewQuinn",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
+    "position": [
+      -29.36,
+      -12.22,
+      -1.23
+    ],
+    "tags": [
+      "#辞書",
+      "#フィンランド語",
+      "#英語",
+      "#言語学習",
+      "#ウェブアプリ"
+    ],
+    "summary": {
+      "oneLiner": "フィンランド語から英語への翻訳を迅速に行う辞書アプリ。",
+      "highlights": [
+        "高速な検索機能を持つ辞書。",
+        "シンプルで使いやすいインターフェース。"
+      ],
+      "targetAudience": "フィンランド語を学ぶ人や翻訳を必要とする人。",
+      "hackIdea": "ユーザーのフィードバックをもとに、発音ガイド機能を追加したり、他の言語への翻訳機能を拡張する。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50704833,
+    "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+    "url": "https://github.com/hiAndrewQuinn/fork-point",
+    "hnUrl": "https://news.ycombinator.com/item?id=50704833",
+    "points": 23,
+    "commentsCount": 0,
+    "author": "hiAndrewQuinn",
+    "postedDate": "2026-11-30",
+    "cluster": "productivity-pkm",
+    "position": [
+      2.97,
+      42.02,
+      13.52
+    ],
+    "tags": [
+      "#言語学習",
+      "#プログラミング",
+      "#自己改善"
+    ],
+    "summary": {
+      "oneLiner": "プログラミング言語を学ぶためのインタラクティブな練習ツール。",
+      "highlights": [
+        "初めての間違いに戻り、学び直すことができる機能。",
+        "自分の進捗を追跡し、効果的に学習を進められる設計。"
+      ],
+      "targetAudience": "プログラミングを学んでいる初心者や中級者に最適。",
+      "hackIdea": "ユーザーの進捗を可視化するダッシュボード機能を追加し、モチベーションを高める。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50741720,
+    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "url": "https://github.com/adriantips/boltossource",
+    "hnUrl": "https://news.ycombinator.com/item?id=50741720",
+    "points": 54,
+    "commentsCount": 42,
+    "author": "adrianbyte",
     "postedDate": "2026-12-03",
     "cluster": "systems-hardware",
     "position": [
-      -15.23,
-      -29.32,
-      -26.86
+      4.03,
+      -25.01,
+      -3.86
     ],
     "tags": [
-      "#SQL",
-      "#データベース",
-      "#オープンソース"
+      "#OperatingSystem",
+      "#HobbyProject",
+      "#OpenSource"
     ],
     "summary": {
-      "oneLiner": "オープンソースのIcebergテーブル向けのサブ秒SQL解析データベース。",
+      "oneLiner": "自作のx64-86オペレーティングシステム、BoltOSの紹介。",
       "highlights": [
-        "リアルタイムの分析オプションとして二次データコピーを必要としない。",
-        "プロプライエタリなベンダーロックインなしで高性能を実現。"
+        "170K行のコードで構成されている。",
+        "デスクトップ版とARM版の2種類が存在する。"
       ],
-      "targetAudience": "データ分析やデータベースに関心のある開発者。",
-      "hackIdea": "さらに多様なデータソースとの統合機能を追加し、ユーザーの利便性を向上させる。"
+      "targetAudience": "OS開発やプログラミングに興味がある人々。",
+      "hackIdea": "コミュニティからのフィードバックを受けて、UIの改善や新機能の追加を行う。"
     },
     "isSupernova": false
   },
   {
-    "id": 50750751,
-    "title": "Show HN: Hup – A persistent terminal multiplexer for Mac & iOS",
-    "url": "https://greaterexpanse.com/hup/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50750751",
-    "points": 4,
-    "commentsCount": 0,
-    "author": "polytap",
+    "id": 50744619,
+    "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+    "url": "https://github.com/hyscaler/HyScribe",
+    "hnUrl": "https://news.ycombinator.com/item?id=50744619",
+    "points": 94,
+    "commentsCount": 80,
+    "author": "Sid_Lmao",
     "postedDate": "2026-12-03",
     "cluster": "devtools-compilers",
     "position": [
-      38.27,
-      10.41,
-      1.01
+      27.26,
+      13.41,
+      -20.11
     ],
     "tags": [
-      "#ターミナル",
-      "#マルチプレクサ",
-      "#Mac",
-      "#iOS"
+      "#Rust",
+      "#WordPress",
+      "#CMS"
     ],
     "summary": {
-      "oneLiner": "MacとiOS向けの永続的なターミナルマルチプレクサです。",
+      "oneLiner": "Rustで書かれたWordPressのドロップイン代替品。",
       "highlights": [
-        "複数のターミナルセッションを同時に管理できる機能",
-        "iOSデバイスでもシームレスに使用可能"
+        "Rustのパフォーマンスと安全性を活かしたCMSの提供",
+        "簡単に既存のWordPressサイトを置き換え可能な設計"
       ],
-      "targetAudience": "開発者やシステム管理者など、ターミナルを頻繁に使用する人々",
-      "hackIdea": "クラウド同期機能を追加して、異なるデバイス間でのセッション共有を実現する。"
+      "targetAudience": "Rustを使った開発やCMSに興味がある開発者。",
+      "hackIdea": "プラグインシステムを強化して、より多くの機能を追加できるようにする。"
     },
     "isSupernova": false
   },
   {
-    "id": 50750116,
-    "title": "Show HN: Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
-    "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
-    "hnUrl": "https://news.ycombinator.com/item?id=50750116",
-    "points": 9,
+    "id": 50764810,
+    "title": "Show HN: TypePart – Text to CAD that measures the part it made",
+    "url": "https://typepart.com",
+    "hnUrl": "https://news.ycombinator.com/item?id=50764810",
+    "points": 3,
     "commentsCount": 0,
-    "author": "jibsil",
+    "author": "AlexandrBel",
+    "postedDate": "2026-12-04",
+    "cluster": "web-creative",
+    "position": [
+      -24.24,
+      -13.79,
+      -4.23
+    ],
+    "tags": [
+      "#CAD",
+      "#デザイン",
+      "#AI"
+    ],
+    "summary": {
+      "oneLiner": "テキストからCAD図面を生成し、作成した部品の寸法を測定するアプリ。",
+      "highlights": [
+        "テキスト入力から即座にCAD図面を生成する機能。",
+        "生成した部品のサイズを自動で測定する革新的な技術。"
+      ],
+      "targetAudience": "CADデザインを行うエンジニアやデザイナー。",
+      "hackIdea": "ユーザーがカスタマイズ可能な部品テンプレートを提供し、より多様な設計を可能にする。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50748159,
+    "title": "Show HN: 3–5x faster inference for computer vision models, fastforks",
+    "url": "https://github.com/kleinicke/fastforks",
+    "hnUrl": "https://news.ycombinator.com/item?id=50748159",
+    "points": 7,
+    "commentsCount": 4,
+    "author": "kleinicke",
     "postedDate": "2026-12-03",
     "cluster": "ai-agents",
     "position": [
-      -49.49,
-      18.78,
-      -10.94
+      -52.06,
+      15.04,
+      -2.2
     ],
     "tags": [
       "#AI",
-      "#LLM",
-      "#KVcache"
+      "#コンピュータビジョン",
+      "#高速推論"
     ],
     "summary": {
-      "oneLiner": "Mallard 1.0は、より小型のKVキャッシュを持ちながら類似のパフォーマンスを提供するAIモデルです。",
+      "oneLiner": "コンピュータビジョンモデルの推論速度を3〜5倍向上させるアプリ。",
       "highlights": [
-        "KVキャッシュが5.2倍小型化されている。",
-        "Qwen 3.8と同等のパフォーマンスを実現している。"
+        "コンピュータビジョンモデルにおける推論速度の劇的な向上。",
+        "オープンソースであり、誰でも利用・改善が可能。"
       ],
-      "targetAudience": "AIや機械学習に関心がある開発者や研究者。",
-      "hackIdea": "さらなる軽量化を追求し、低リソース環境でも動作可能なバージョンを開発する。"
+      "targetAudience": "AIや機械学習に関心のある開発者や研究者。",
+      "hackIdea": "さらに多くのモデルに対応できるよう、サポートするフレームワークを増やす。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50715415,
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "url": "https://gomodel.enterpilot.io/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50715415",
+    "points": 68,
+    "commentsCount": 38,
+    "author": "santiago-pl",
+    "postedDate": "2026-12-01",
+    "cluster": "ai-agents",
+    "position": [
+      -29.16,
+      14.39,
+      12.79
+    ],
+    "tags": [
+      "#AI",
+      "#オープンソース",
+      "#ゲートウェイ"
+    ],
+    "summary": {
+      "oneLiner": "GoModelはAIトラフィックを管理するオープンソースのゲートウェイです。",
+      "highlights": [
+        "LiteLLMやOmniRouteからの移行が進んでいる。",
+        "145K以上のDockerプルと45人以上の貢献者がいる。"
+      ],
+      "targetAudience": "AIを活用する企業や開発者に最適。",
+      "hackIdea": "ユーザーがより簡単にトラフィック分析を行えるダッシュボード機能を追加したい。"
     },
     "isSupernova": false
   },
@@ -726,9 +1071,9 @@
     "postedDate": "2026-11-30",
     "cluster": "devtools-compilers",
     "position": [
-      34.2,
-      23.81,
-      -23.54
+      24.8,
+      29.65,
+      -22.47
     ],
     "tags": [
       "#Golang",
@@ -736,77 +1081,13 @@
       "#コンパイラ"
     ],
     "summary": {
-      "oneLiner": "Toy controlled EnglishをGolangコードに変換するアプリ。",
+      "oneLiner": "Toyによる英語からGolangコードへの変換ツール。",
       "highlights": [
-        "自然言語からプログラムコードへの変換を簡易化。",
-        "教育や学習に役立つツールとしての可能性。"
+        "自然言語を使って簡単にコードを生成できる。",
+        "Golangの学習やプロトタイプ作成に役立つ。"
       ],
-      "targetAudience": "プログラミングを学びたい人や教育者。",
-      "hackIdea": "他のプログラミング言語にも対応し、ユーザーインターフェースを改善する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50715415,
-    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-    "url": "https://gomodel.enterpilot.io/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50715415",
-    "points": 66,
-    "commentsCount": 37,
-    "author": "santiago-pl",
-    "postedDate": "2026-12-01",
-    "cluster": "ai-agents",
-    "position": [
-      -40.71,
-      9.81,
-      -38.82
-    ],
-    "tags": [
-      "#AI",
-      "#オープンソース",
-      "#ゲートウェイ"
-    ],
-    "summary": {
-      "oneLiner": "GoModelはAI管理のためのオープンソースゲートウェイです。",
-      "highlights": [
-        "145K以上のDockerプルがある人気のプロジェクト。",
-        "LiteLLMやOmniRouteからの移行を選ぶ企業が増えている。"
-      ],
-      "targetAudience": "AIシステムを効率的に管理したい開発者や企業。",
-      "hackIdea": "ユーザーインターフェースを改善し、リアルタイムの分析ダッシュボードを追加することで、より直感的な操作を実現したい。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50748684,
-    "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
-    "url": "https://macotron.statico.io/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50748684",
-    "points": 7,
-    "commentsCount": 0,
-    "author": "statico",
-    "postedDate": "2026-12-03",
-    "cluster": "productivity-pkm",
-    "position": [
-      12.24,
-      23.81,
-      32.72
-    ],
-    "tags": [
-      "#Mac",
-      "#menuBar",
-      "#plugins",
-      "#QuickJS",
-      "#productivity"
-    ],
-    "summary": {
-      "oneLiner": "美しいMacメニューバー用プラグインを提供するアプリ",
-      "highlights": [
-        "複数の小さなユーティリティを統合して使いやすさを向上",
-        "QuickJSを使用しており、エージェント対応"
-      ],
-      "targetAudience": "複数のMac用ユーティリティを使っているユーザー",
-      "hackIdea": "ユーザーのカスタマイズをさらに強化するためのテーマ機能を追加する"
+      "targetAudience": "プログラミングを学びたい人や開発者。",
+      "hackIdea": "他の言語への変換機能を追加することで、より多くのユーザーを対象にする。"
     },
     "isSupernova": false
   },
@@ -821,147 +1102,23 @@
     "postedDate": "2026-12-02",
     "cluster": "devtools-compilers",
     "position": [
-      33.86,
-      28.42,
-      -23.12
+      26.38,
+      31.24,
+      -23.76
     ],
     "tags": [
       "#プログラミング",
       "#パズル",
-      "#言語設計"
+      "#詩"
     ],
     "summary": {
-      "oneLiner": "北欧の詩的なスタイルでプログラムを書く新しい言語。",
+      "oneLiner": "Hávamálの形式でプログラムを書くパズルプログラミング言語。",
       "highlights": [
-        "Hávamálの特定の韻律を用いたプログラミング言語である。",
-        "Advent of Codeスタイルのパズルを楽しむために設計されている。"
+        "Hávamálの特定の韻律と頭韻を必要とする独自の構文。",
+        "Advent of Codeスタイルのパズルを楽しむために設計された言語。"
       ],
       "targetAudience": "プログラミングと詩に興味がある人々。",
-      "hackIdea": "より多くのパズルや課題を追加し、コミュニティで共有できるプラットフォームを構築する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50748193,
-    "title": "Show HN: What each Mexican consulate asks in income for a residence visa",
-    "url": "https://mexico-residency-guide.vercel.app/consulates",
-    "hnUrl": "https://news.ycombinator.com/item?id=50748193",
-    "points": 4,
-    "commentsCount": 0,
-    "author": "phillipmex",
-    "postedDate": "2026-12-03",
-    "cluster": "web-creative",
-    "position": [
-      -22.46,
-      -34.85,
-      15.14
-    ],
-    "tags": [
-      "#メキシコ",
-      "#ビザ",
-      "#領事館"
-    ],
-    "summary": {
-      "oneLiner": "メキシコの居住ビザ取得に必要な収入要件をまとめたサイト。",
-      "highlights": [
-        "各メキシコ領事館が要求する収入要件を一覧化している。",
-        "ビザ申請を考えている人にとって有用な情報が提供されている。"
-      ],
-      "targetAudience": "メキシコでの居住を考えている人や留学希望者。",
-      "hackIdea": "各領事館の要件を視覚化したインタラクティブマップを追加したい。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50747517,
-    "title": "Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars",
-    "url": "https://firicon.vercel.app",
-    "hnUrl": "https://news.ycombinator.com/item?id=50747517",
-    "points": 3,
-    "commentsCount": 2,
-    "author": "firaslatrach",
-    "postedDate": "2026-12-03",
-    "cluster": "web-creative",
-    "position": [
-      -17.92,
-      -14.42,
-      31.86
-    ],
-    "tags": [
-      "#SVG",
-      "#アイコン",
-      "#デザイン"
-    ],
-    "summary": {
-      "oneLiner": "793の二色SVGアイコンと名前ベースのSVGアバターを提供するアプリ。",
-      "highlights": [
-        "多様なデザインスタイルのアイコンを提供。",
-        "ユーザーの名前に基づいたアバター生成機能がユニーク。"
-      ],
-      "targetAudience": "デザイナーやウェブ開発者に最適。",
-      "hackIdea": "ユーザーが自分のスタイルにカスタマイズできる機能を追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50746400,
-    "title": "Show HN: Who owes whom in the AI buildout, mapped from SEC filings",
-    "url": "https://data.beetl.io/ai-bubble/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50746400",
-    "points": 2,
-    "commentsCount": 0,
-    "author": "rykam",
-    "postedDate": "2026-12-03",
-    "cluster": "ai-agents",
-    "position": [
-      -40.73,
-      4.75,
-      -35.99
-    ],
-    "tags": [
-      "#AI",
-      "#SECフィリング",
-      "#マッピング"
-    ],
-    "summary": {
-      "oneLiner": "AIの発展における資金の流れをSECの報告書から可視化したアプリ。",
-      "highlights": [
-        "AI関連の企業や投資家の関係を視覚的に理解できる。",
-        "SECフィリングを元にしたデータ分析が行われている。"
-      ],
-      "targetAudience": "AI業界の動向を追いたい投資家や研究者。",
-      "hackIdea": "より多くのデータソースを統合し、リアルタイムでの資金の流れを追跡する機能を追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50746026,
-    "title": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
-    "url": "https://sprite32.com",
-    "hnUrl": "https://news.ycombinator.com/item?id=50746026",
-    "points": 3,
-    "commentsCount": 1,
-    "author": "hosel",
-    "postedDate": "2026-12-03",
-    "cluster": "ai-agents",
-    "position": [
-      -35.83,
-      21.64,
-      -11.34
-    ],
-    "tags": [
-      "#AI",
-      "#DiffusionModel",
-      "#Sprites"
-    ],
-    "summary": {
-      "oneLiner": "32×32スプライトのためのオープンソースの拡散モデルをゼロから開発したアプリ。",
-      "highlights": [
-        "オープンソースであるため、誰でも利用・改良が可能。",
-        "32×32という独特なサイズのスプライト生成に特化している。"
-      ],
-      "targetAudience": "ゲーム開発者やアーティストに特に役立つ。",
-      "hackIdea": "ユーザーが独自のスタイルやデザインを簡単に追加できる機能を実装する。"
+      "hackIdea": "他の文学作品や文化的要素を取り入れた派生言語を作成し、さらなるパズルを追加する。"
     },
     "isSupernova": false
   },
@@ -976,9 +1133,9 @@
     "postedDate": "2026-11-30",
     "cluster": "privacy-decentralized",
     "position": [
-      10.88,
-      -20.6,
-      30.21
+      22.39,
+      -37.86,
+      8.05
     ],
     "tags": [
       "#archive",
@@ -986,106 +1143,13 @@
       "#deduplication"
     ],
     "summary": {
-      "oneLiner": "歴史的なデータを保存し、重複を排除し、暗号化を行う新しいアーカイブ形式。",
+      "oneLiner": "ZARは履歴管理、重複排除、暗号化を備えた新しいアーカイブ形式です。",
       "highlights": [
-        "データの歴史を追跡できる機能を持つ。",
-        "重複データを排除することでストレージを効率的に使用する。"
+        "過去のバージョンを管理できる履歴機能",
+        "データの重複を排除することでストレージを最適化"
       ],
-      "targetAudience": "データ管理やプライバシーに関心のある開発者やユーザー。",
-      "hackIdea": "ユーザーインターフェースを改善し、より直感的に利用できるようにする。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50744414,
-    "title": "Show HN: Draw on my keyboard",
-    "url": "https://wuemeli.com/blog/you-can-now-draw-on-my-keyboard/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50744414",
-    "points": 4,
-    "commentsCount": 0,
-    "author": "wuemeli",
-    "postedDate": "2026-12-03",
-    "cluster": "web-creative",
-    "position": [
-      -5.66,
-      -11.23,
-      30.55
-    ],
-    "tags": [
-      "#描画",
-      "#キーボード",
-      "#インタラクティブ"
-    ],
-    "summary": {
-      "oneLiner": "キーボード上で描画できる新しいアプリです。",
-      "highlights": [
-        "ユーザーがリアルタイムでキーボード上に絵を描ける機能",
-        "インタラクティブな体験を通じて、クリエイティブな表現を促進"
-      ],
-      "targetAudience": "クリエイティブな活動を楽しむ人々",
-      "hackIdea": "描いた絵を保存したり共有できる機能を追加する"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50729523,
-    "title": "Show HN: Dedistock – cheap dedicated servers you can order",
-    "url": "https://dedistock.com/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50729523",
-    "points": 5,
-    "commentsCount": 2,
-    "author": "velsoff",
-    "postedDate": "2026-12-02",
-    "cluster": "systems-hardware",
-    "position": [
-      -5.59,
-      -42.55,
-      -9.97
-    ],
-    "tags": [
-      "#dedicatedservers",
-      "#hosting",
-      "#affordable"
-    ],
-    "summary": {
-      "oneLiner": "手頃な価格で利用できる専用サーバーの注文が可能。",
-      "highlights": [
-        "コストパフォーマンスに優れた専用サーバーの提供。",
-        "簡単にオンラインで注文できる使いやすさ。"
-      ],
-      "targetAudience": "コストを抑えつつ専用サーバーを必要とする開発者や企業。",
-      "hackIdea": "ユーザーが必要なリソースをカスタマイズできるオプションを追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50743988,
-    "title": "Show HN: BPM Finder – In-browser tempo detector for full audio files",
-    "url": "https://bpmfinderonline.com/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50743988",
-    "points": 4,
-    "commentsCount": 1,
-    "author": "xjtumj",
-    "postedDate": "2026-12-03",
-    "cluster": "web-creative",
-    "position": [
-      -10.17,
-      -18.66,
-      30.73
-    ],
-    "tags": [
-      "#BPMFinder",
-      "#音楽",
-      "#オーディオ分析"
-    ],
-    "summary": {
-      "oneLiner": "ブラウザ内でフルオーディオファイルのテンポを検出できるアプリ。",
-      "highlights": [
-        "フルオーディオファイルのBPMを簡単に検出できる機能。",
-        "ブラウザで動作するため、特別なソフトウェアのインストールが不要。"
-      ],
-      "targetAudience": "音楽制作やDJに興味がある人々。",
-      "hackIdea": "ユーザーが自分のオーディオファイルをアップロードして、複数のトラックのBPMを比較できる機能を追加する。"
+      "targetAudience": "データ管理やプライバシーを重視する開発者やユーザー",
+      "hackIdea": "より直感的なユーザーインターフェースを追加して、初心者でも使いやすくする"
     },
     "isSupernova": false
   },
@@ -1100,149 +1164,85 @@
     "postedDate": "2026-11-30",
     "cluster": "web-creative",
     "position": [
-      -1.32,
-      -13.32,
-      13.44
+      -3.99,
+      -5.55,
+      22.04
     ],
     "tags": [
-      "#MIDI",
       "#ピアノ",
+      "#MIDI",
       "#ウェブアプリ"
     ],
     "summary": {
-      "oneLiner": "MIDIファイルを使ってピアノの練習ができるウェブアプリ。",
+      "oneLiner": "ウェブ上でMIDIファイルを使ってピアノを練習できるアプリ。",
       "highlights": [
-        "AIを活用してリアルタイムでフィードバックが得られる。",
-        "従来のアプリに比べてサブスクリプションなしで多様な曲が楽しめる。"
+        "MIDIファイルを入力として選択し、落ちてくる音符を表示するインターフェース。",
+        "サブスクリプションなしで多様な曲を楽しめる。"
       ],
-      "targetAudience": "ピアノを学びたい初心者や中級者。",
-      "hackIdea": "ユーザーが自分のMIDIファイルをアップロードできる機能を追加する。"
+      "targetAudience": "ピアノを学びたい人やアプリで練習したい人に最適。",
+      "hackIdea": "ユーザーが自分のMIDIファイルをアップロードできる機能を追加したい。"
     },
     "isSupernova": false
   },
   {
-    "id": 50743744,
-    "title": "Show HN: Hemmingway Cloud – up to 1,500 tok/s per user for Inkling 2 Mini",
-    "url": "https://cloud.hemmingway.io/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50743744",
-    "points": 2,
-    "commentsCount": 0,
-    "author": "Lukack",
+    "id": 50752947,
+    "title": "Show HN: Marble3 – a 3D game engine for the web",
+    "url": "https://marble3.dev/",
+    "hnUrl": "https://news.ycombinator.com/item?id=50752947",
+    "points": 5,
+    "commentsCount": 4,
+    "author": "benoit-hirbec",
     "postedDate": "2026-12-03",
-    "cluster": "devtools-compilers",
+    "cluster": "web-creative",
     "position": [
-      17.79,
-      14.24,
-      -3.65
+      -23.67,
+      -10.77,
+      37.83
     ],
     "tags": [
-      "#AI",
-      "#コンパイラ",
-      "#開発ツール"
-    ],
-    "summary": {
-      "oneLiner": "Inkling 2 Mini向けの高性能なトークン処理サービス。",
-      "highlights": [
-        "ユーザーあたり最大1,500トークン/秒の処理速度。",
-        "効率的なテキスト処理を提供する新しいツール。"
-      ],
-      "targetAudience": "開発者やAIを利用したテキスト処理に興味のある人。",
-      "hackIdea": "さらに多機能なテキスト編集機能を追加し、ユーザーインターフェースを改善する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50733032,
-    "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-    "url": "https://pumpup.com",
-    "hnUrl": "https://news.ycombinator.com/item?id=50733032",
-    "points": 19,
-    "commentsCount": 19,
-    "author": "pea",
-    "postedDate": "2026-12-02",
-    "cluster": "productivity-pkm",
-    "position": [
-      0.31,
-      22.9,
-      -0.7
-    ],
-    "tags": [
-      "#自動化",
-      "#スタートアップ",
-      "#ワークフロー"
-    ],
-    "summary": {
-      "oneLiner": "スタートアップの成長を促進するためのエージェントワークフロー構築ツール。",
-      "highlights": [
-        "スタートアップ運営のプレイブックを活用して自動化を実現。",
-        "特に初期段階の企業のオペレーター向けに設計されている。"
-      ],
-      "targetAudience": "初期段階のスタートアップ運営に関わる人々。",
-      "hackIdea": "ユーザーが自身の業務に特化したパーソナライズ可能なテンプレートを作成できる機能を追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50731180,
-    "title": "Show HN: Warpgate 0.31 – open-source SSH/RDP/K8s bastion/PAM, now with GitOps",
-    "url": "https://warpgate.null.page/",
-    "hnUrl": "https://news.ycombinator.com/item?id=50731180",
-    "points": 6,
-    "commentsCount": 0,
-    "author": "hardex",
-    "postedDate": "2026-12-02",
-    "cluster": "devtools-compilers",
-    "position": [
-      22.31,
-      8.41,
-      -20.23
-    ],
-    "tags": [
-      "#SSH",
-      "#RDP",
-      "#K8s",
-      "#bastion",
-      "#GitOps"
-    ],
-    "summary": {
-      "oneLiner": "オープンソースのSSH/RDP/K8sバスティオンでGitOpsに対応したアプリ。",
-      "highlights": [
-        "SSH、RDP、K8sに対応したマルチプロトコルのバスティオン。",
-        "GitOpsを採用し、運用の自動化を実現。"
-      ],
-      "targetAudience": "開発者やシステム管理者に最適。",
-      "hackIdea": "ユーザーインターフェースをさらに改善し、設定の視覚化を追加する。"
-    },
-    "isSupernova": false
-  },
-  {
-    "id": 50724857,
-    "title": "Show HN: Open-Source Tour of Python",
-    "url": "https://tourofpython.dev",
-    "hnUrl": "https://news.ycombinator.com/item?id=50724857",
-    "points": 17,
-    "commentsCount": 2,
-    "author": "kez_",
-    "postedDate": "2026-12-02",
-    "cluster": "productivity-pkm",
-    "position": [
-      6.78,
-      22.28,
-      2.13
-    ],
-    "tags": [
-      "#Python",
-      "#学習",
+      "#3Dゲーム",
+      "#ウェブエンジン",
       "#オープンソース"
     ],
     "summary": {
-      "oneLiner": "面接準備のための無料のPython学習プラットフォーム。",
+      "oneLiner": "ブラウザ上で動作する軽量な3Dゲームエンジン。",
       "highlights": [
-        "有料の学習プラットフォームの代替となる無料リソース。",
-        "Pythonのスキルを手軽に向上させるためのツール。"
+        "TypeScriptとThree.jsを組み合わせた設計。",
+        "WebAssemblyで動作するBullet物理エンジンを搭載。"
       ],
-      "targetAudience": "Pythonを学びたい人や面接準備中の人。",
-      "hackIdea": "インタラクティブな練習問題やプロジェクトを追加して、実践的なスキル向上を図る。"
+      "targetAudience": "ウェブゲーム開発に興味がある開発者。",
+      "hackIdea": "より多様なプラットフォームへの対応や、サンプルゲームの追加を検討。"
+    },
+    "isSupernova": false
+  },
+  {
+    "id": 50752786,
+    "title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input",
+    "url": "https://github.com/michaeldmueller/hue-claude",
+    "hnUrl": "https://news.ycombinator.com/item?id=50752786",
+    "points": 3,
+    "commentsCount": 0,
+    "author": "lurkingllama",
+    "postedDate": "2026-12-03",
+    "cluster": "productivity-pkm",
+    "position": [
+      14.16,
+      34.04,
+      13.01
+    ],
+    "tags": [
+      "#PhilipsHue",
+      "#ClaudeCode",
+      "#Productivity"
+    ],
+    "summary": {
+      "oneLiner": "Claude Codeの入力待ちをPhilips Hueのライトで知らせるプラグイン。",
+      "highlights": [
+        "Claude Codeが入力を待っているときにライトが点灯する機能。",
+        "ターミナルをチェックするリマインダーとしても使用可能。"
+      ],
+      "targetAudience": "タスク管理やリマインダーを効率化したい開発者。",
+      "hackIdea": "音声通知機能を追加して、より直感的なリマインダーにする。"
     },
     "isSupernova": false
   }
